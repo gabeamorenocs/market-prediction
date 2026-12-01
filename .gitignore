@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/.model_cache/
+node_modules/
+frontend/dist/
+.DS_Store
+backend/.improve/
+backend/.improve_run.log
